@@ -1,1 +1,1 @@
-Welcome to the architect wiki!
+* 代码规范 - http://mdo.github.io/code-guide/
